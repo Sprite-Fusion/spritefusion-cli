@@ -1,0 +1,51 @@
+{
+  "name": "spritefusion",
+  "version": "1.0.0",
+  "description": "Connect Claude Code, Codex, Cursor, VS Code, Windsurf, Gemini CLI, and OpenCode to Sprite Fusion for game-ready pixel art: sprites, animations, 8 directions, palettes, normal maps, and VFX.",
+  "type": "module",
+  "bin": {
+    "spritefusion": "bin/spritefusion.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "spritefusion",
+    "sprite-fusion",
+    "mcp",
+    "model-context-protocol",
+    "pixel-art",
+    "sprites",
+    "sprite-sheet",
+    "animation",
+    "game-assets",
+    "game-dev",
+    "godot",
+    "unity",
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "cursor",
+    "vscode",
+    "windsurf",
+    "gemini-cli",
+    "opencode"
+  ],
+  "homepage": "https://www.spritefusion.com/docs/ai-agents",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sprite-Fusion/spritefusion-cli.git"
+  },
+  "bugs": "https://github.com/Sprite-Fusion/spritefusion-cli/issues",
+  "license": "MIT",
+  "author": "Sprite Fusion (https://www.spritefusion.com)"
+}
